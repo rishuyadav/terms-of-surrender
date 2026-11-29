@@ -17,7 +17,10 @@ No account required · Source-backed findings · Rules-based preview works witho
 
 ## See it in action
 
-![Terms of Surrender demo: contract intake, analysis, and source-linked reports](docs/assets/demo.gif)
+https://github.com/user-attachments/assets/764d0c39-5202-4b08-8ea4-33e476a167d3
+
+
+
 
 See the app in action before trying an agreement of your own.
 
